@@ -1,0 +1,37 @@
+{
+  "name": "contact-app",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "cross-env NODE_ENV=production server",
+    "dev": "cross-env NODE_ENV=development node --watch ./server/index.js",
+    "test": "cross-env NODE_ENV=testing node --test",
+    "start-local": "concurrently \"npm run server\" \"npm run client\"",
+    "dev-local": "node --watch ./server/index.js",
+    "test-local": "node --test",
+    "mock-start": "concurrently \"npm run mock-server\" \"npm run client\"",
+    "server": "node --watch ./server/index.js",
+    "mock-server": "json-server -p 3001 db.json",
+    "client": "npm run dev --prefix client",
+    "build": "cd client && npm install && npm run build"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^9.2.0",
+    "json-server": "^1.0.0-beta.3",
+    "supertest": "^7.1.4"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.5",
+    "cross-env": "^10.0.0",
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.17.2"
+  }
+}

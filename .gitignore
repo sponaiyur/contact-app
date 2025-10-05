@@ -1,0 +1,47 @@
+# Node.js dependencies (ignore everywhere)
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Build output
+dist/
+build/
+.next/
+out/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+logs
+*.log
+
+# Environment files (never commit secrets!)
+.env
+.env.*.local
+
+# Database and test files
+db.json
+*.db
+*.sqlite
+*.sqlite3
+
+# Standalone test/development files
+mongo.js
+usernames_and_ids.txt
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Editor settings
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
